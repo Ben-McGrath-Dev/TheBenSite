@@ -1378,7 +1378,7 @@ All USDAA reformations.
 
 
 
-## 60\. MORE ON CARCOSA	
+## 60\. MORE ON CARCOSA
 
 
 
@@ -1386,3 +1386,16 @@ There used to be many inhabitants of Carcosa. Enough to develop a small village 
 
 
 
+## 61\. Updated UNI code:
+
+
+
+UNI000-A-GW00
+
+
+
+UNI000 = Universe 0 
+
+\-A = Realm 10 (Optional if there is only 1)
+
+\-GW00 = Game World 00 (Optional if it doesn't take place in a game world)
